@@ -6,23 +6,26 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "8.47.69.0",
+      "server": "104.18.32.47",
       "server_port": 443,
-      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
+      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
       "tls": {
         "enabled": true,
-        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
+        "server_name": "sinavm2.soft10.ir",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/vl-53580685",
+        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
         "headers": {
-          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
+          "Host": "sinavm2.soft10.ir"
         }
       }
     },

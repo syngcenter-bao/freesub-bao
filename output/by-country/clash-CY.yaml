@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+  server: 185.137.233.194
+  port: 443
+  udp: true
+  type: vless
+  uuid: cc5e2e3e-758e-4985-b5bd-90d674ea6539
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tJ43ggifa3AgFwcwwuBJQCU7A7bfb95v6eyxUAKyOBc
+    short-id: 8131bdec386de92c
+  servername: vpn.line.sdcsduhsdhfgsdf.ru
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+rules:
+- MATCH,PROXIES

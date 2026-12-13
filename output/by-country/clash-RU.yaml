@@ -5,30 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 222.167.237.236
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 168.113.140.19
   port: 443
   udp: true
   type: vless
-  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
+  uuid: c12e8e70-410d-4fb5-9409-b0068b8999f4
   tls: true
-  servername: tansy-crest.cdn.cachefleet.com
+  servername: cdn.juk.su
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: 3fa1cdac1830d911
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 176.108.248.27
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
-    short-id: 9edbb5ce2d308687
-  servername: fin6.starmy.store
-  client-fingerprint: edge
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select

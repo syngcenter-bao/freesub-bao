@@ -5,26 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 103.88.243.142
-  port: 11592
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 168.113.140.19
+  server: 222.167.237.177
   port: 443
   udp: true
   type: vless
-  uuid: c12e8e70-410d-4fb5-9409-b0068b8999f4
+  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
   tls: true
-  servername: cdn.juk.su
+  servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc
+    grpc-service-name: 86851c9f1da3ba07
 proxy-groups:
 - name: PROXIES
   type: select

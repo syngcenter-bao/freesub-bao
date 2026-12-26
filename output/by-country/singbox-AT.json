@@ -4,17 +4,35 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇦🇹 奥地利 (Austria) 01 - xiaohe",
-      "server": "31.77.117.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "104.18.94.107",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
+      }
     },
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 02 - xiaohe",
-      "server": "154.47.19.43",
+      "server": "154.47.19.38",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +40,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 03 - xiaohe",
-      "server": "154.47.19.38",
+      "server": "154.47.19.43",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -44,17 +62,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 06 - xiaohe",
-      "server": "82.110.60.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "31.77.117.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -70,23 +83,31 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇦🇹 奥地利 (Austria) 08 - xiaohe",
-      "server": "82.110.60.89",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "154.47.19.44",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 09 - xiaohe",
-      "server": "82.110.60.26",
-      "server_port": 1270,
+      "server": "95.177.87.56",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -98,8 +119,8 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 10 - xiaohe",
-      "server": "31.77.117.17",
-      "server_port": 1270,
+      "server": "82.110.60.105",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -124,8 +145,8 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 12 - xiaohe",
-      "server": "82.110.60.105",
-      "server_port": 11371,
+      "server": "82.110.60.44",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -135,38 +156,29 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 13 - xiaohe",
-      "server": "152.53.33.156",
-      "server_port": 443,
-      "uuid": "9056b54b-fee1-4c05-a7a2-bacfb296eb7a",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.53.33.156"
-        }
+      "server": "82.110.60.89",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 14 - xiaohe",
-      "server": "154.47.19.44",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "82.110.60.26",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -185,7 +197,7 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 16 - xiaohe",
-      "server": "82.110.60.44",
+      "server": "31.77.117.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -198,7 +210,7 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 17 - xiaohe",
-      "server": "95.177.87.56",
+      "server": "82.110.60.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",

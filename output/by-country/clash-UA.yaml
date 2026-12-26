@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  server: 178.93.231.16
+  server: 178.93.231.7
   port: 52014
   udp: true
   type: vless
@@ -25,7 +25,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  server: 178.93.231.7
+  server: 178.93.231.16
   port: 52014
   udp: true
   type: vless
@@ -38,7 +38,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  server: 178.93.231.6
+  server: 178.94.237.6
   port: 11371
   udp: true
   type: vmess
